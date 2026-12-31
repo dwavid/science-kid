@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://h10u1tg2k070"]
+
+[ext_resource type="Script" uid="uid://3ni7e8fw84dr" path="res://killzone.gd" id="1_agego"]
+[ext_resource type="Texture2D" uid="uid://c2hv223qp3ldi" path="res://assets/sprites/world_tileset.png" id="2_uqwxq"]
+[ext_resource type="PackedScene" uid="uid://jvgm3dw85lra" path="res://scenes/killzone.tscn" id="3_nto5u"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_eae4f"]
+size = Vector2(16, 29)
+
+[node name="PoisonPit" type="Node2D" unique_id=480212294]
+script = ExtResource("1_agego")
+
+[node name="Poison" type="Sprite2D" parent="." unique_id=933787566]
+texture = ExtResource("2_uqwxq")
+region_enabled = true
+region_rect = Rect2(64, 176, 16, 32)
+
+[node name="Killzone" parent="." unique_id=498381861 instance=ExtResource("3_nto5u")]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Killzone" unique_id=2107789602]
+position = Vector2(0, 1)
+shape = SubResource("RectangleShape2D_eae4f")

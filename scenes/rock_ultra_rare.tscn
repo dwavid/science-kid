@@ -1,0 +1,62 @@
+[gd_scene format=3 uid="uid://b8rtn3lirp0kt"]
+
+[ext_resource type="Script" uid="uid://db3ean1g4y6t" path="res://scripts/rock.gd" id="1_k08o6"]
+[ext_resource type="AudioStream" uid="uid://bor5mrbs40m37" path="res://assets/sounds/collect5.wav" id="2_022wn"]
+[ext_resource type="Texture2D" uid="uid://d2ja1armdwqee" path="res://assets/sprites/rock_ultra_rare.png" id="2_k08o6"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_022wn"]
+atlas = ExtResource("2_k08o6")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kfajh"]
+atlas = ExtResource("2_k08o6")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ujp7j"]
+atlas = ExtResource("2_k08o6")
+region = Rect2(0, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_aa3qt"]
+atlas = ExtResource("2_k08o6")
+region = Rect2(16, 16, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_nnrwk"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_022wn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kfajh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ujp7j")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_aa3qt")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_68h2w"]
+radius = 7.0
+
+[node name="rock_ultra_rare" type="Area2D" unique_id=1580388504]
+collision_mask = 2
+script = ExtResource("1_k08o6")
+point_value = 50
+collect_sound = ExtResource("2_022wn")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=934898792]
+sprite_frames = SubResource("SpriteFrames_nnrwk")
+autoplay = "default"
+frame_progress = 0.53280157
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=664741214]
+shape = SubResource("CircleShape2D_68h2w")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1454767087]
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

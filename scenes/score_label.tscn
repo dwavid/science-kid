@@ -1,0 +1,74 @@
+[gd_scene format=3 uid="uid://b7wot0asjyx23"]
+
+[ext_resource type="FontFile" uid="uid://dfv3d76cvt4jm" path="res://assets/fonts/PixelOperator8-Bold.ttf" id="1_rkbmc"]
+[ext_resource type="Texture2D" uid="uid://ds3audkjrjcxv" path="res://assets/sprites/coin.png" id="2_83l75"]
+
+[node name="HUD" type="CanvasLayer" unique_id=255309742]
+
+[node name="HUDControl" type="Control" parent="." unique_id=2024903183]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+
+[node name="ScoreLabel" type="Label" parent="HUDControl" unique_id=56577200]
+layout_mode = 0
+offset_left = 64.0
+offset_top = 14.0
+offset_right = 104.0
+offset_bottom = 48.0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.39215687)
+theme_override_fonts/font = ExtResource("1_rkbmc")
+theme_override_font_sizes/font_size = 32
+text = "0"
+vertical_alignment = 1
+
+[node name="Sprite2D" type="Sprite2D" parent="HUDControl" unique_id=282389592]
+position = Vector2(39, 30)
+scale = Vector2(3, 3)
+texture = ExtResource("2_83l75")
+region_enabled = true
+region_rect = Rect2(0, 0, 16, 16)
+
+[node name="OLabel" type="Label" parent="HUDControl" unique_id=118658544]
+layout_mode = 0
+offset_left = 190.0
+offset_top = 14.0
+offset_right = 223.0
+offset_bottom = 48.0
+theme_override_colors/font_color = Color(0, 0.4509804, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.39215687)
+theme_override_fonts/font = ExtResource("1_rkbmc")
+theme_override_font_sizes/font_size = 32
+text = "O"
+vertical_alignment = 1
+
+[node name="2Label" type="Label" parent="HUDControl" unique_id=2029178215]
+layout_mode = 0
+offset_left = 219.0
+offset_top = 28.0
+offset_right = 236.0
+offset_bottom = 46.0
+theme_override_colors/font_color = Color(0, 0.4509804, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.39215687)
+theme_override_fonts/font = ExtResource("1_rkbmc")
+theme_override_font_sizes/font_size = 16
+text = "2"
+vertical_alignment = 1
+
+[node name="OxLevelLabel" type="Label" parent="HUDControl" unique_id=1427259595]
+layout_mode = 0
+offset_left = 249.0
+offset_top = 14.0
+offset_right = 282.0
+offset_bottom = 48.0
+theme_override_colors/font_color = Color(0, 1, 0, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.39215687)
+theme_override_fonts/font = ExtResource("1_rkbmc")
+theme_override_font_sizes/font_size = 32
+text = "100"
+vertical_alignment = 1
