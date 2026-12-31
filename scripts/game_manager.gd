@@ -30,6 +30,17 @@ func add_oxygen():
 		oxygen += 20
 	oxygen_sound.play()
 	ox_level_label.text = str(oxygen)
+	update_oxygen_color()
+
+func update_oxygen_color():
+	if oxygen <= 10:
+		ox_level_label.add_theme_color_override("font_color", Color(1.0, 0.0, 0.0, 1.0))
+	elif oxygen <= 25:
+		ox_level_label.add_theme_color_override("font_color", Color(1.0, 0.5, 0.0, 1.0))
+	elif oxygen <= 50:
+		ox_level_label.add_theme_color_override("font_color", Color(1.0, 1.0, 0.0, 1.0))
+	else:
+		ox_level_label.add_theme_color_override("font_color", Color(0.0, 1.0, 0.0, 1.0))
 	
 func set_health(num):
 	health = num
@@ -40,13 +51,7 @@ func _on_timer_timeout() -> void:
 	if oxygen > 0:
 		oxygen -= 1
 		ox_level_label.text = str(oxygen)
-		# Handle label font color for oxygen level
-		if oxygen <= 50 and oxygen > 20:
-			ox_level_label.add_theme_color_override("font_color", Color(1.0, 1.0, 0.0, 1.0))
-		elif oxygen <= 25 and oxygen > 10:
-			ox_level_label.add_theme_color_override("font_color", Color(1.0, 0.5, 0.0, 1.0))
-		elif oxygen <= 10:
-			ox_level_label.add_theme_color_override("font_color", Color(1.0, 0.0, 0.0, 1.0))
+		update_oxygen_color()
 	else:
 		set_health(0)
 		ox_level_label.text = str(oxygen)
