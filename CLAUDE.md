@@ -25,6 +25,13 @@ build and publishes it to GitHub Pages (Pages source: GitHub Actions).
 - `scenes/game.tscn`: the first level (astronomy, on an ice planet)
 - `scripts/game_manager.gd`: score, oxygen, messages, teleport and restart
 
+## Ideas
+
+`ideas/backlog.md` is the backlog of game ideas from me and my son
+(`ideas/README.md` explains the format). Check it when asked what to build next.
+When you implement an idea, mark it `[x]` and move it to **Done**. Don't build
+an idea just because it's listed; wait until asked.
+
 ## Current level
 
 - Start at the base, collect space rocks, then reach the teleporter at the far right.
