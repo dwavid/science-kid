@@ -10,7 +10,7 @@ config_version=5
 
 [application]
 
-config/name="Astronaut-Game"
+config/name="Science Kid"
 run/main_scene="uid://dtcl56rfjlw2c"
 config/features=PackedStringArray("4.6", "Forward Plus")
 config/icon="res://icon.svg"

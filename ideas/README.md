@@ -1,6 +1,6 @@
 # Ideas
 
-A place to write down ideas for Science Man: new worlds, enemies, items,
+A place to write down ideas for Science Kid: new worlds, enemies, items,
 levels, or anything else. No idea is too silly or too big.
 
 ## Adding an idea

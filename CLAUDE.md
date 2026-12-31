@@ -1,9 +1,9 @@
-# Science Man
+# Science Kid
 
 A 2D platformer where you play as a scientist. Each world is a field of science:
 astronomy first, then chemistry, biology, physics and geology.
 
-Built with **Godot 4.6** and GDScript. Playable at https://dwavid.github.io/science-man/
+Built with **Godot 4.6** and GDScript. Playable at https://dwavid.github.io/science-kid/
 
 ## Git
 

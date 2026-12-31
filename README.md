@@ -1,1 +1,1 @@
-# science-man
+# science-kid
