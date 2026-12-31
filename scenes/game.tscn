@@ -5,6 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://hlxtfclmv83a" path="res://scenes/player.tscn" id="1_uwrxv"]
 [ext_resource type="Texture2D" uid="uid://mu8h7dyr781e" path="res://assets/backgrounds/Big-Background-No-Moon.png" id="2_ca42v"]
 [ext_resource type="Texture2D" uid="uid://4kpgccby5eo3" path="res://assets/backgrounds/Dark-Mountains.png" id="2_ir15t"]
+[ext_resource type="Texture2D" uid="uid://d1tjtcmufavnf" path="res://assets/backgrounds/Ice-Ground.png" id="20_icegr"]
 [ext_resource type="Texture2D" uid="uid://c2hv223qp3ldi" path="res://assets/sprites/world_tileset.png" id="2_yqjtg"]
 [ext_resource type="AudioStream" uid="uid://bw628017587xh" path="res://assets/sounds/explosion.wav" id="3_0tnpc"]
 [ext_resource type="PackedScene" uid="uid://b8vxuic4tig6y" path="res://scenes/platform.tscn" id="3_lnu2h"]
@@ -328,23 +329,32 @@ z_index = -1
 scroll_scale = Vector2(0.05, 0.05)
 repeat_size = Vector2(1152, 0)
 repeat_times = 3
-follow_viewport = false
 
 [node name="Sprite2D" type="Sprite2D" parent="Background/Parallax2D" unique_id=1717852838]
-position = Vector2(913, -66)
+position = Vector2(547, 309)
 texture = ExtResource("2_ca42v")
 
 [node name="Parallax2D2" type="Parallax2D" parent="Background" unique_id=1098402954]
 z_index = -1
 scroll_scale = Vector2(0.1, 0.1)
-scroll_offset = Vector2(-27, -9)
+scroll_offset = Vector2(0, 191)
 repeat_size = Vector2(540, 0)
 repeat_times = 10
-follow_viewport = false
 
 [node name="Sprite2D" type="Sprite2D" parent="Background/Parallax2D2" unique_id=1725507597]
-position = Vector2(2182, 0)
+position = Vector2(270, 81)
 texture = ExtResource("2_ir15t")
+
+[node name="IceGround" type="Parallax2D" parent="Background"]
+z_index = -1
+scroll_scale = Vector2(0.25, 0.1)
+scroll_offset = Vector2(0, 321)
+repeat_size = Vector2(540, 0)
+repeat_times = 10
+
+[node name="Sprite2D" type="Sprite2D" parent="Background/IceGround"]
+position = Vector2(270, 60)
+texture = ExtResource("20_icegr")
 
 [node name="GameManager" type="Node" parent="." unique_id=1552416018]
 unique_name_in_owner = true
